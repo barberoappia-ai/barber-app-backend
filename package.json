@@ -16,7 +16,7 @@
     "dev:simple": "concurrently \"npm run client:dev\" \"npm run server:simple\"",
     "dev:mongodb": "concurrently \"npm run client:dev\" \"npm run server:mongodb\"",
     "seed": "node api/seed.js",
-    "start": "node api/server.js"
+    "start": "node mongodb-server.js"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.0",
